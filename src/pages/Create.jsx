@@ -41,7 +41,7 @@ const Create = () => {
             type="text"
             name="username"
             value={formdata.username}
-            placeholder="Enter product name"
+            placeholder="Enter username"
             className="border px-3 "
             onChange={handleChange}
           />
@@ -52,7 +52,7 @@ const Create = () => {
             type="text"
             name="age"
             value={formdata.age}
-            placeholder="Enter product price"
+            placeholder="Enter your age"
             className="border px-3 "
             onChange={handleChange}
           />
@@ -63,7 +63,7 @@ const Create = () => {
             type="text"
             name="DOB"
             value={formdata.DOB}
-            placeholder="Enter product Description"
+            placeholder="Enter you DOB"
             className="border px-3"
             onChange={handleChange}
           />
